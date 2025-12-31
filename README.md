@@ -30,4 +30,4 @@ Welcome to the **IoTNexus** project — a feature  driven IoT platform built on 
 ---
 
 ## 🎯 Vision
-IoTNexus starts as a **ThingsBoard  extended MVP**, evolves into a **feature  driven competitor**, and matures into a **platform  agnostic enterprise solution** deployable anywhere.
+IoTNexus starts as a **ThingsBoard  extended MVP**, our mission is to evolve IoTNexus into a **feature  driven competitor**, and matures into a **platform  agnostic enterprise solution** deployable anywhere.
